@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Be Still | The Gino Vibe</title>
-<meta name="description" content="Be Still: meditation music from The Gino Vibe. Guitar, space and breath, made for slowing down. No ads, loop or set a timer.">
+<title>Still Vibes | The Gino Vibe</title>
+<meta name="description" content="Still Vibes: meditation music from The Gino Vibe. Guitar, space and breath, made for slowing down. No ads, loop or set a timer.">
 <link rel="icon" href="img/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Macondo&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
@@ -47,6 +47,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(22,15,10,.9);backdrop-fi
 @keyframes breathe{0%,100%{transform:scale(.92);opacity:.6}50%{transform:scale(1.04);opacity:1}}
 .hero h1{font-size:clamp(56px,8vw,96px);color:var(--amber);margin-bottom:18px}
 .hero p{font-size:20px;color:var(--soft)}
+.hero .eyebrow{font-size:15px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
 .hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
 /* player */
@@ -105,7 +106,8 @@ footer{border-top:1px solid var(--line);background:#100a06}
 <section class="hero">
   <div class="badge"><img src="img/logos/the-gino-vibe-lotus-emblem.png" alt="The Gino Vibe meditation emblem: a figure sitting cross-legged on a lotus under a rising arc" width="1200" height="628"></div>
   <div>
-    <h1>Be still.</h1>
+    <p class="eyebrow">Still Vibes</p>
+    <h1>Tranquilo.</h1>
     <p>Music made for slowing down. Guitar, space and breath, written and recorded for meditation, sleep and quiet mornings.</p>
     <div class="row">
       <a class="btn fill" href="#listen">Start listening</a>
@@ -146,7 +148,7 @@ footer{border-top:1px solid var(--line);background:#100a06}
   <img src="img/logos/the-gino-vibe-sunset-pick.png" alt="The Gino Vibe guitar pick emblem: a sunset over gold waves" width="600" height="699" style="height:auto">
   <div>
     <h2>The full library</h2>
-    <p class="sub" style="margin-top:12px">A handful of tracks will always be free here. The full Be Still library, with longer sessions and new tracks first, will live on Patreon.</p>
+    <p class="sub" style="margin-top:12px">A handful of tracks will always be free here. The full Still Vibes library, with longer sessions and new tracks first, will live on Patreon.</p>
     <a class="btn" href="#" aria-disabled="true">Patreon (coming soon)</a>
   </div>
 </div></section>
@@ -200,7 +202,7 @@ footer{border-top:1px solid var(--line);background:#100a06}
     btn.disabled=true;t.textContent='Adding you...';
     try{
       const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-        body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'New email signup: Be Still (meditation)',from_name:'The Gino Vibe website',email,list:'Be Still meditation'})});
+        body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'New email signup: Still Vibes (meditation)',from_name:'The Gino Vibe website',email,list:'Still Vibes meditation'})});
       const j=await r.json();
       if(j.success){t.textContent="You're on the list. Thanks!";f.reset()}else throw 0;
     }catch(_){t.textContent="That didn't go through. Try again, or email theginovibe@proton.me."}
