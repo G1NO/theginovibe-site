@@ -373,9 +373,7 @@ footer{border-top:1px solid var(--line);background:#120c08}
     ['wild-world','Wild World','Angel Force USA show at Mozambique, Laguna Beach · Duo'],
     ['we-should-get-together','We Should Get Together','Just me and a guitar'],
     ['wake-me-up-dc','Wake Me Up','Angel Force USA benefit, Fort Belvoir, VA · Trio with violin and bass'],
-    ['three-little-birds','Three Little Birds','Angel Force USA show at Mozambique, Laguna Beach · Trio'],
-    ['pour-another-drink','Pour Another Drink','Original · Live at Lola\'s, Belize'],
-    ['we-love-tonight','We Love Tonight','Original · Live at Lola\'s, Belize']
+    ['three-little-birds','Three Little Birds','Angel Force USA show at Mozambique, Laguna Beach · Trio']
   ];
   document.getElementById('cliplist').innerHTML=clips.map(([f,t,d])=>`<div class="clip"><video controls playsinline preload="none" poster="video/${f}.jpg" src="video/${f}.mp4"></video><div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 
