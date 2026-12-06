@@ -69,7 +69,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(25,17,12,.88);backdrop-f
 
 /* music */
 .music{background:var(--bg2);border-block:1px solid var(--line)}
-.mgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:32px}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr);max-width:640px;gap:28px;margin-top:32px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px)}
 .single{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
 .cover{width:132px;aspect-ratio:1;border-radius:14px;background:url(img/window.jpg) center/cover;box-shadow:0 10px 30px rgba(0,0,0,.5)}
@@ -226,7 +226,7 @@ footer{border-top:1px solid var(--line);background:#120c08}
 
 <section class="band music" id="music"><div class="wrap">
   <h2>New music's on the way.</h2>
-  <p class="sub" style="margin-top:14px">I've got a vault of songs I've been sitting on. They're finally getting recorded and released one at a time as <em>Thoughts Become Things</em>, and each one comes with the story of how it happened.</p>
+  <p class="sub" style="margin-top:14px">I've got a vault of songs I've been sitting on. They're finally getting recorded and released one at a time as <em>Thoughts Become Things</em>.</p>
   <div class="mgrid">
     <div class="card single">
       <div class="cover" role="img" aria-label="Single artwork placeholder"></div>
@@ -241,12 +241,6 @@ footer{border-top:1px solid var(--line);background:#120c08}
         <button class="btn fill" type="submit">Hear it first</button>
       </form>
       <div class="thanks" style="grid-column:1/-1"></div>
-    </div>
-    <div class="card">
-      <h3>The story behind the song</h3>
-      <p class="sub" style="margin-top:12px">Every song has a story behind it, like where it came from, who it's about, and what was going on when I wrote it. Get on the list and you'll hear them first.</p>
-      <a class="btn ghost" href="#music">Get on the list</a>
-      
     </div>
   </div>
 </div></section>
@@ -294,7 +288,7 @@ footer{border-top:1px solid var(--line);background:#120c08}
   <div>
     <h2>Hey, I'm Gino.</h2>
     <p>Ten years barefoot on an island in Belize, playing music for whoever walked in. Now I'm back in SoCal doing the same thing, with shoes on. Mostly.</p>
-    <p>Give me a guitar and a room full of people, and I'm good. Solo, duo, trio or full band. Bring me in for your night, or get on the list for new music and the stories behind it.</p>
+    <p>Give me a guitar and a room full of people, and I'm good. Solo, duo, trio or full band. Bring me in for your night, or get on the list for new music.</p>
     <div class="facts" style="margin-top:18px"><a class="btn ghost" href="#music">Get on the list</a><a class="btn fill" href="#book">Hire me for your event</a></div>
   </div>
 </div></section>
@@ -341,7 +335,7 @@ footer{border-top:1px solid var(--line);background:#120c08}
 
 <section class="band" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap" style="text-align:center">
   <h2>Stay in the loop.</h2>
-  <p class="sub" style="margin:14px auto 0">New songs, show dates and the occasional story. No spam, ever.</p>
+  <p class="sub" style="margin:14px auto 0">New songs and show dates. No spam, ever.</p>
   <form class="signup" data-signup style="max-width:520px;margin:22px auto 0">
     <input type="email" required placeholder="Your email" aria-label="Your email">
     <button class="btn fill" type="submit">Sign me up</button>
