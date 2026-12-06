@@ -59,8 +59,11 @@ header{position:sticky;top:0;z-index:40;background:rgba(25,17,12,.88);backdrop-f
 .trip img{width:100%;height:100%;object-fit:cover;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .trip img:first-child{object-position:center 45%}
 .trip{position:relative}
-.trip.logo-hero{aspect-ratio:auto;max-width:520px}
-.trip.logo-hero img{height:auto;object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+.trip.logo-hero{aspect-ratio:1/1;max-width:540px;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);display:grid;place-items:center}
+.trip.logo-hero .bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center;border-radius:0;box-shadow:none}
+.trip.logo-hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(closest-side,rgba(25,17,12,.15),rgba(25,17,12,.55))}
+.trip.logo-hero img{position:relative;z-index:2;width:84%;height:auto;object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(0 14px 30px rgba(0,0,0,.6))}
+@media (prefers-reduced-motion:reduce){.trip.logo-hero .bgvid{display:none}.trip.logo-hero{background:url(video/hero-sunset-poster.jpg) 40% center/cover}}
 .trip::after{content:"";position:absolute;inset:-40px;z-index:-1;background:radial-gradient(closest-side,rgba(234,165,75,.28),transparent)}
 
 /* music */
@@ -214,6 +217,7 @@ footer{border-top:1px solid var(--line);background:#120c08}
     </div>
   </div>
   <div class="trip logo-hero">
+    <video class="bgvid" src="video/hero-sunset.mp4" poster="video/hero-sunset-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     <img src="img/logos/gino-defalco-hero.png" alt="Gino DeFalco logo: a man playing acoustic guitar cross-legged in front of an island sunset with palm trees" width="907" height="860">
   </div>
 </section>
